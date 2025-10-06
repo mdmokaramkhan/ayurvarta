@@ -1,0 +1,124 @@
+<svg width="400" height="600" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Subtle gradients with Ayurvedic colors -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF9C4;stop-opacity:0.1"/>
+      <stop offset="50%" style="stop-color:#E8F5E8;stop-opacity:0.05"/>
+      <stop offset="100%" style="stop-color:#FCE4EC;stop-opacity:0.1"/>
+    </linearGradient>
+    
+    <radialGradient id="centerGlow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" style="stop-color:#FF9800;stop-opacity:0.05"/>
+      <stop offset="50%" style="stop-color:#4CAF50;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#E91E63;stop-opacity:0.02"/>
+    </radialGradient>
+    
+    <linearGradient id="leafPattern" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:0.1"/>
+      <stop offset="100%" style="stop-color:#8BC34A;stop-opacity:0.05"/>
+    </linearGradient>
+    
+    <linearGradient id="lotusPattern" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E91E63;stop-opacity:0.08"/>
+      <stop offset="100%" style="stop-color:#F8BBD9;stop-opacity:0.03"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="600" fill="url(#bgGradient)"/>
+  
+  <!-- Central glow -->
+  <rect width="400" height="600" fill="url(#centerGlow)"/>
+  
+  <!-- Large decorative lotus (very subtle) -->
+  <g transform="translate(200,240)" opacity="0.15">
+    <!-- Outer petals -->
+    <g>
+      <ellipse cx="0" cy="-50" rx="15" ry="40" fill="url(#lotusPattern)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-50" rx="15" ry="40" fill="url(#lotusPattern)" transform="rotate(30)"/>
+      <ellipse cx="0" cy="-50" rx="15" ry="40" fill="url(#lotusPattern)" transform="rotate(60)"/>
+      <ellipse cx="0" cy="-50" rx="15" ry="40" fill="url(#lotusPattern)" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-50" rx="15" ry="40" fill="url(#lotusPattern)" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-50" rx="15" ry="40" fill="url(#lotusPattern)" transform="rotate(150)"/>
+      <ellipse cx="0" cy="-50" rx="15" ry="40" fill="url(#lotusPattern)" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-50" rx="15" ry="40" fill="url(#lotusPattern)" transform="rotate(210)"/>
+      <ellipse cx="0" cy="-50" rx="15" ry="40" fill="url(#lotusPattern)" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-50" rx="15" ry="40" fill="url(#lotusPattern)" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-50" rx="15" ry="40" fill="url(#lotusPattern)" transform="rotate(300)"/>
+      <ellipse cx="0" cy="-50" rx="15" ry="40" fill="url(#lotusPattern)" transform="rotate(330)"/>
+    </g>
+    <!-- Inner petals -->
+    <g>
+      <ellipse cx="0" cy="-30" rx="10" ry="25" fill="url(#lotusPattern)" transform="rotate(15)"/>
+      <ellipse cx="0" cy="-30" rx="10" ry="25" fill="url(#lotusPattern)" transform="rotate(45)"/>
+      <ellipse cx="0" cy="-30" rx="10" ry="25" fill="url(#lotusPattern)" transform="rotate(75)"/>
+      <ellipse cx="0" cy="-30" rx="10" ry="25" fill="url(#lotusPattern)" transform="rotate(105)"/>
+      <ellipse cx="0" cy="-30" rx="10" ry="25" fill="url(#lotusPattern)" transform="rotate(135)"/>
+      <ellipse cx="0" cy="-30" rx="10" ry="25" fill="url(#lotusPattern)" transform="rotate(165)"/>
+      <ellipse cx="0" cy="-30" rx="10" ry="25" fill="url(#lotusPattern)" transform="rotate(195)"/>
+      <ellipse cx="0" cy="-30" rx="10" ry="25" fill="url(#lotusPattern)" transform="rotate(225)"/>
+      <ellipse cx="0" cy="-30" rx="10" ry="25" fill="url(#lotusPattern)" transform="rotate(255)"/>
+      <ellipse cx="0" cy="-30" rx="10" ry="25" fill="url(#lotusPattern)" transform="rotate(285)"/>
+      <ellipse cx="0" cy="-30" rx="10" ry="25" fill="url(#lotusPattern)" transform="rotate(315)"/>
+      <ellipse cx="0" cy="-30" rx="10" ry="25" fill="url(#lotusPattern)" transform="rotate(345)"/>
+    </g>
+  </g>
+  
+  <!-- Floating leaves pattern -->
+  <g opacity="0.08">
+    <!-- Top area -->
+    <ellipse cx="80" cy="120" rx="12" ry="6" fill="url(#leafPattern)" transform="rotate(30)"/>
+    <ellipse cx="320" cy="100" rx="10" ry="5" fill="url(#leafPattern)" transform="rotate(-20)"/>
+    <ellipse cx="150" cy="80" rx="8" ry="4" fill="url(#leafPattern)" transform="rotate(45)"/>
+    
+    <!-- Middle area -->
+    <ellipse cx="50" cy="300" rx="14" ry="7" fill="url(#leafPattern)" transform="rotate(-45)"/>
+    <ellipse cx="350" cy="280" rx="11" ry="5" fill="url(#leafPattern)" transform="rotate(60)"/>
+    <ellipse cx="280" cy="200" rx="9" ry="4" fill="url(#leafPattern)" transform="rotate(-30)"/>
+    
+    <!-- Bottom area -->
+    <ellipse cx="120" cy="480" rx="13" ry="6" fill="url(#leafPattern)" transform="rotate(15)"/>
+    <ellipse cx="300" cy="500" rx="10" ry="5" fill="url(#leafPattern)" transform="rotate(-60)"/>
+    <ellipse cx="180" cy="520" rx="8" ry="4" fill="url(#leafPattern)" transform="rotate(40)"/>
+  </g>
+  
+  <!-- Subtle flowing lines -->
+  <g opacity="0.06">
+    <path d="M0,150 Q100,120 200,150 Q300,180 400,150" 
+          fill="none" stroke="#4CAF50" stroke-width="1"/>
+    <path d="M0,300 Q100,270 200,300 Q300,330 400,300" 
+          fill="none" stroke="#FF9800" stroke-width="1"/>
+    <path d="M0,450 Q100,420 200,450 Q300,480 400,450" 
+          fill="none" stroke="#E91E63" stroke-width="1"/>
+  </g>
+  
+  <!-- Minimal mandala circles -->
+  <g transform="translate(200,240)" opacity="0.05">
+    <circle r="100" fill="none" stroke="#FF9800" stroke-width="0.5"/>
+    <circle r="120" fill="none" stroke="#4CAF50" stroke-width="0.5"/>
+    <circle r="140" fill="none" stroke="#E91E63" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Corner accents -->
+  <g opacity="0.04">
+    <!-- Top corners -->
+    <circle cx="50" cy="50" r="20" fill="#4CAF50"/>
+    <circle cx="350" cy="50" r="15" fill="#FF9800"/>
+    
+    <!-- Bottom corners -->
+    <circle cx="50" cy="550" r="18" fill="#E91E63"/>
+    <circle cx="350" cy="550" r="22" fill="#FFC107"/>
+  </g>
+  
+  <!-- Scattered dots for texture -->
+  <g opacity="0.03">
+    <circle cx="100" cy="200" r="1" fill="#4CAF50"/>
+    <circle cx="300" cy="180" r="1.5" fill="#FF9800"/>
+    <circle cx="150" cy="350" r="1" fill="#E91E63"/>
+    <circle cx="250" cy="380" r="1.5" fill="#8BC34A"/>
+    <circle cx="80" cy="420" r="1" fill="#FFC107"/>
+    <circle cx="320" cy="400" r="1" fill="#4CAF50"/>
+    <circle cx="60" cy="250" r="1.5" fill="#FF9800"/>
+    <circle cx="340" cy="320" r="1" fill="#E91E63"/>
+  </g>
+</svg>

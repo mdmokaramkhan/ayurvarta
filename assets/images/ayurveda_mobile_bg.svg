@@ -1,0 +1,98 @@
+<svg width="375" height="812" viewBox="0 0 375 812" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Ultra-subtle gradients -->
+    <radialGradient id="primaryGlow" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:0.03"/>
+      <stop offset="50%" style="stop-color:#FF9800;stop-opacity:0.02"/>
+      <stop offset="100%" style="stop-color:#E91E63;stop-opacity:0.01"/>
+    </radialGradient>
+    
+    <linearGradient id="subtleLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:0.05"/>
+      <stop offset="100%" style="stop-color:#8BC34A;stop-opacity:0.02"/>
+    </linearGradient>
+    
+    <radialGradient id="lotusCenter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FF9800;stop-opacity:0.04"/>
+      <stop offset="100%" style="stop-color:#FFC107;stop-opacity:0.01"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Base background -->
+  <rect width="375" height="812" fill="#FAFAFA"/>
+  
+  <!-- Primary glow -->
+  <rect width="375" height="812" fill="url(#primaryGlow)"/>
+  
+  <!-- Central lotus motif (extremely subtle) -->
+  <g transform="translate(187.5, 300)" opacity="0.08">
+    <!-- Simple lotus outline -->
+    <circle r="60" fill="none" stroke="#4CAF50" stroke-width="0.5" opacity="0.3"/>
+    <circle r="40" fill="none" stroke="#FF9800" stroke-width="0.5" opacity="0.4"/>
+    <circle r="20" fill="url(#lotusCenter)" opacity="0.5"/>
+    
+    <!-- Minimalist petals -->
+    <g opacity="0.3">
+      <ellipse cx="0" cy="-35" rx="8" ry="20" fill="#E91E63" fill-opacity="0.1" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-35" rx="8" ry="20" fill="#E91E63" fill-opacity="0.1" transform="rotate(60)"/>
+      <ellipse cx="0" cy="-35" rx="8" ry="20" fill="#E91E63" fill-opacity="0.1" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-35" rx="8" ry="20" fill="#E91E63" fill-opacity="0.1" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-35" rx="8" ry="20" fill="#E91E63" fill-opacity="0.1" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-35" rx="8" ry="20" fill="#E91E63" fill-opacity="0.1" transform="rotate(300)"/>
+    </g>
+  </g>
+  
+  <!-- Floating organic shapes -->
+  <g opacity="0.04">
+    <!-- Top section -->
+    <ellipse cx="60" cy="120" rx="15" ry="8" fill="url(#subtleLeaf)" transform="rotate(25)"/>
+    <ellipse cx="300" cy="90" rx="12" ry="6" fill="#FF9800" transform="rotate(-15)"/>
+    <ellipse cx="180" cy="60" rx="10" ry="5" fill="#E91E63" transform="rotate(45)"/>
+    
+    <!-- Middle section -->
+    <ellipse cx="40" cy="400" rx="18" ry="9" fill="#4CAF50" transform="rotate(-30)"/>
+    <ellipse cx="320" cy="380" rx="14" ry="7" fill="url(#subtleLeaf)" transform="rotate(40)"/>
+    <ellipse cx="150" cy="450" rx="11" ry="6" fill="#FFC107" transform="rotate(-20)"/>
+    
+    <!-- Bottom section -->
+    <ellipse cx="80" cy="650" rx="16" ry="8" fill="#E91E63" transform="rotate(35)"/>
+    <ellipse cx="280" cy="680" rx="13" ry="7" fill="#4CAF50" transform="rotate(-25)"/>
+    <ellipse cx="200" cy="720" rx="9" ry="5" fill="#FF9800" transform="rotate(50)"/>
+  </g>
+  
+  <!-- Gentle flowing lines -->
+  <g opacity="0.03" fill="none" stroke-width="1">
+    <path d="M0,200 Q100,180 200,200 Q300,220 375,200" stroke="#4CAF50"/>
+    <path d="M0,400 Q100,380 200,400 Q300,420 375,400" stroke="#FF9800"/>
+    <path d="M0,600 Q100,580 200,600 Q300,620 375,600" stroke="#E91E63"/>
+  </g>
+  
+  <!-- Subtle geometric accents -->
+  <g opacity="0.02">
+    <!-- Top accent -->
+    <path d="M0,0 L50,0 L0,50 Z" fill="#4CAF50"/>
+    <path d="M375,0 L325,0 L375,50 Z" fill="#FF9800"/>
+    
+    <!-- Bottom accent -->
+    <path d="M0,812 L50,812 L0,762 Z" fill="#E91E63"/>
+    <path d="M375,812 L325,812 L375,762 Z" fill="#FFC107"/>
+  </g>
+  
+  <!-- Minimal texture dots -->
+  <g opacity="0.025">
+    <circle cx="120" cy="180" r="1" fill="#4CAF50"/>
+    <circle cx="280" cy="160" r="1.5" fill="#FF9800"/>
+    <circle cx="90" cy="320" r="1" fill="#E91E63"/>
+    <circle cx="300" cy="350" r="1.5" fill="#8BC34A"/>
+    <circle cx="150" cy="520" r="1" fill="#FFC107"/>
+    <circle cx="250" cy="580" r="1" fill="#4CAF50"/>
+    <circle cx="70" cy="480" r="1.5" fill="#FF9800"/>
+    <circle cx="320" cy="500" r="1" fill="#E91E63"/>
+  </g>
+  
+  <!-- Very subtle Om symbol -->
+  <g transform="translate(187.5, 150)" opacity="0.015">
+    <path d="M-15,0 Q-20,-10 -10,-15 Q0,-10 10,-15 Q20,-10 15,0 Q10,10 0,5 Q-10,10 -15,0 Z" 
+          fill="#FF9800"/>
+  </g>
+</svg>
